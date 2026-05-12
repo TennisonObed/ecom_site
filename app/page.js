@@ -6,6 +6,7 @@ import ServerComponent from "./ServeComp";
 import ThemeButton from "@/components/ui/button";
 import Cart from "@/components/Order/Cart";
 import Payment from "@/components/Order/Payment";
+import { FoodProvider } from "@/context/foods";
 
 // React Routing - react-router-dom -> 3rd party library
 // Next Routing -> App Routing / Folder based Routing  -> inbuild tool
@@ -13,7 +14,6 @@ import Payment from "@/components/Order/Payment";
 export default function Home() {
   const [first, setfirst] = useState("hello");
   const [title, settitle] = useState("Error Boundary");
-
 
   useEffect(() => {}, []);
 

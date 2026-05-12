@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { StoreProvider } from "@/store/providers";
+import { FoodProvider } from "@/context/foods";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +23,9 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <div id="layout-wrapper">
-          <StoreProvider>{children}</StoreProvider>
+          <FoodProvider>
+            <StoreProvider>{children}</StoreProvider>
+          </FoodProvider>
         </div>
       </body>
     </html>

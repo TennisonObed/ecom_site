@@ -27,5 +27,5 @@ export const FoodsContext = createContext(null);
 export const useFoods = () => useContext(FoodsContext);
 
 export const FoodProvider = ({ children }) => {
-  return <FoodsContext.Provider>{children}</FoodsContext.Provider>;
+  return <FoodsContext.Provider value={seaFoods}>{children}</FoodsContext.Provider>;
 };
